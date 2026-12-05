@@ -97,3 +97,118 @@
   background: #faf8f4 !important;
   border: 1px solid #ded7cb !important;
 }
+
+html.dark {
+  color-scheme: dark;
+  --background: 150 18% 9%;
+  --foreground: 140 18% 92%;
+  --card: 145 18% 12%;
+  --card-foreground: 140 18% 92%;
+  --popover: 145 18% 12%;
+  --popover-foreground: 140 18% 92%;
+  --primary: 145 35% 36%;
+  --primary-foreground: 140 18% 95%;
+  --secondary: 145 16% 20%;
+  --secondary-foreground: 140 18% 92%;
+  --muted: 145 16% 20%;
+  --muted-foreground: 140 12% 68%;
+  --accent: 145 16% 20%;
+  --accent-foreground: 140 18% 92%;
+  --destructive: 6 55% 48%;
+  --destructive-foreground: 140 18% 95%;
+  --border: 145 14% 27%;
+  --input: 145 14% 27%;
+  --ring: 145 35% 50%;
+}
+
+html.dark [class~="bg-[#f5f2eb]"] {
+  background-color: #111a14;
+}
+
+html.dark [class~="bg-[#faf8f4]"],
+html.dark [class~="bg-[#faf8f4]/95"] {
+  background-color: #19241d;
+}
+
+html.dark [class~="bg-[#f4efe6]"],
+html.dark [class~="bg-[#f8f5ee]"] {
+  background-color: #222f26;
+}
+
+html.dark [class~="bg-[#ede7dc]"],
+html.dark [class~="bg-[#e5dfd4]"] {
+  background-color: #2b3930;
+}
+
+html.dark [class~="bg-[#e8f2ec]"],
+html.dark [class~="bg-[#e6f4ea]"],
+html.dark [class~="bg-[#eef8eb]"],
+html.dark [class~="bg-[#eaf2ed]"] {
+  background-color: #20382a;
+}
+
+html.dark [class~="bg-[#faecea]"],
+html.dark [class~="bg-[#faece8]"] {
+  background-color: #3a2825;
+}
+
+html.dark [class~="bg-[#fef4e5]"],
+html.dark [class~="bg-[#fae7c8]"] {
+  background-color: #3a3324;
+}
+
+html.dark [class~="text-[#12271c]"] {
+  color: #e5eee7;
+}
+
+html.dark [class~="text-[#506457]"],
+html.dark [class~="text-[#74877b]"],
+html.dark [class~="text-[#83978a]"] {
+  color: #aab9ae;
+}
+
+html.dark [class~="text-[#1d4231]"],
+html.dark [class~="text-[#18432d]"],
+html.dark [class~="text-[#1e5d3a]"],
+html.dark [class~="text-[#2f6f34]"],
+html.dark [class~="text-[#17462e]"] {
+  color: #a8d5b8;
+}
+
+html.dark [class~="text-[#912d1e]"],
+html.dark [class~="text-[#9b3a1a]"] {
+  color: #f0a69a;
+}
+
+html.dark [class~="text-[#8c5610]"],
+html.dark [class~="text-[#a86c18]"] {
+  color: #e9c27e;
+}
+
+html.dark [class~="border-[#ded7cb]"],
+html.dark [class~="border-[#c0dcc9]"],
+html.dark [class~="border-[#bde2cb]"],
+html.dark [class~="border-[#bde0ca]"],
+html.dark [class~="border-[#cbe8c6]"] {
+  border-color: #3b4c40;
+}
+
+html.dark [class~="border-[#f0c0b8]"],
+html.dark [class~="border-[#f2c3b8]"] {
+  border-color: #62403a;
+}
+
+html.dark [class~="border-[#f6d7ab]"] {
+  border-color: #5b4b2e;
+}
+
+html.dark .leaflet-popup-content-wrapper,
+html.dark .leaflet-popup-tip {
+  background: #19241d !important;
+  color: #e5eee7 !important;
+  border-color: #3b4c40 !important;
+}
+
+html.dark .leaflet-container {
+  background: #222f26 !important;
+}

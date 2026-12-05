@@ -2,7 +2,7 @@
 
 import * as React from "react"
 import Link from "next/link"
-import { Bell, Menu, Calendar, CheckCircle2, AlertTriangle, AlertCircle, Info, Check, Radio } from "lucide-react"
+import { Bell, Menu, Calendar, CheckCircle2, AlertTriangle, AlertCircle, Info, Moon, Sun } from "lucide-react"
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
 import { useWeek } from "@/context/WeekContext"
 
@@ -59,9 +59,24 @@ export function Topbar({ title }: { title?: string }) {
   const { week, setWeek, toggleMobileMenu } = useWeek()
   const [notifications, setNotifications] = React.useState<NotificationItem[]>(INITIAL_NOTIFICATIONS)
   const [isOpen, setIsOpen] = React.useState(false)
+  const [isDarkMode, setIsDarkMode] = React.useState(false)
   const dropdownRef = React.useRef<HTMLDivElement>(null)
 
   const unreadCount = notifications.filter((n) => n.unread).length
+
+  React.useEffect(() => {
+    const savedTheme = window.localStorage.getItem("roadpulse-theme")
+    const shouldUseDarkMode = savedTheme === "dark"
+    setIsDarkMode(shouldUseDarkMode)
+    document.documentElement.classList.toggle("dark", shouldUseDarkMode)
+  }, [])
+
+  const toggleDarkMode = () => {
+    const nextIsDarkMode = !isDarkMode
+    setIsDarkMode(nextIsDarkMode)
+    document.documentElement.classList.toggle("dark", nextIsDarkMode)
+    window.localStorage.setItem("roadpulse-theme", nextIsDarkMode ? "dark" : "light")
+  }
 
   React.useEffect(() => {
     function handleClickOutside(event: MouseEvent) {
@@ -237,6 +252,16 @@ export function Topbar({ title }: { title?: string }) {
             </div>
           )}
         </div>
+
+        <button
+          onClick={toggleDarkMode}
+          className="p-2 rounded-lg text-[#506457] hover:text-[#12271c] hover:bg-[#ede7dc] transition-colors focus:outline-none"
+          aria-label={`Switch to ${isDarkMode ? "light" : "dark"} mode`}
+          aria-pressed={isDarkMode}
+          title={`Switch to ${isDarkMode ? "light" : "dark"} mode`}
+        >
+          {isDarkMode ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
+        </button>
       </div>
     </header>
   )
