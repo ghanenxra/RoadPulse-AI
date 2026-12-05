@@ -100,79 +100,83 @@
 
 html.dark {
   color-scheme: dark;
-  --background: 150 18% 9%;
-  --foreground: 140 18% 92%;
-  --card: 145 18% 12%;
-  --card-foreground: 140 18% 92%;
-  --popover: 145 18% 12%;
-  --popover-foreground: 140 18% 92%;
-  --primary: 145 35% 36%;
-  --primary-foreground: 140 18% 95%;
-  --secondary: 145 16% 20%;
-  --secondary-foreground: 140 18% 92%;
-  --muted: 145 16% 20%;
-  --muted-foreground: 140 12% 68%;
-  --accent: 145 16% 20%;
-  --accent-foreground: 140 18% 92%;
+  --background: 0 0% 5%;
+  --foreground: 0 0% 94%;
+  --card: 0 0% 8%;
+  --card-foreground: 0 0% 94%;
+  --popover: 0 0% 8%;
+  --popover-foreground: 0 0% 94%;
+  --primary: 0 0% 78%;
+  --primary-foreground: 0 0% 8%;
+  --secondary: 0 0% 15%;
+  --secondary-foreground: 0 0% 94%;
+  --muted: 0 0% 15%;
+  --muted-foreground: 0 0% 65%;
+  --accent: 0 0% 15%;
+  --accent-foreground: 0 0% 94%;
   --destructive: 6 55% 48%;
-  --destructive-foreground: 140 18% 95%;
-  --border: 145 14% 27%;
-  --input: 145 14% 27%;
-  --ring: 145 35% 50%;
+  --destructive-foreground: 0 0% 95%;
+  --border: 0 0% 22%;
+  --input: 0 0% 22%;
+  --ring: 0 0% 60%;
 }
 
 html.dark [class~="bg-[#f5f2eb]"] {
-  background-color: #111a14;
+  background-color: #0d0d0d;
 }
 
 html.dark [class~="bg-[#faf8f4]"],
 html.dark [class~="bg-[#faf8f4]/95"] {
-  background-color: #19241d;
+  background-color: #141414;
 }
 
 html.dark [class~="bg-[#f4efe6]"],
 html.dark [class~="bg-[#f8f5ee]"] {
-  background-color: #222f26;
+  background-color: #1b1b1b;
 }
 
 html.dark [class~="bg-[#ede7dc]"],
 html.dark [class~="bg-[#e5dfd4]"] {
-  background-color: #2b3930;
+  background-color: #242424;
 }
 
 html.dark [class~="bg-[#e8f2ec]"],
 html.dark [class~="bg-[#e6f4ea]"],
 html.dark [class~="bg-[#eef8eb]"],
 html.dark [class~="bg-[#eaf2ed]"] {
-  background-color: #20382a;
+  background-color: #1d1d1d;
 }
 
 html.dark [class~="bg-[#faecea]"],
 html.dark [class~="bg-[#faece8]"] {
-  background-color: #3a2825;
+  background-color: #2b1d1d;
 }
 
 html.dark [class~="bg-[#fef4e5]"],
 html.dark [class~="bg-[#fae7c8]"] {
-  background-color: #3a3324;
+  background-color: #29251d;
 }
 
 html.dark [class~="text-[#12271c]"] {
-  color: #e5eee7;
+  color: #f0f0f0;
 }
 
 html.dark [class~="text-[#506457]"],
 html.dark [class~="text-[#74877b]"],
 html.dark [class~="text-[#83978a]"] {
-  color: #aab9ae;
+  color: #a3a3a3;
 }
 
-html.dark [class~="text-[#1d4231]"],
-html.dark [class~="text-[#18432d]"],
-html.dark [class~="text-[#1e5d3a]"],
-html.dark [class~="text-[#2f6f34]"],
-html.dark [class~="text-[#17462e]"] {
-  color: #a8d5b8;
+html.dark main [class~="text-[#1d4231]"],
+html.dark main [class~="text-[#18432d]"],
+html.dark main [class~="text-[#1e5d3a]"],
+html.dark main [class~="text-[#2f6f34]"],
+html.dark main [class~="text-[#17462e]"],
+html.dark main [class~="text-[#207246]"],
+html.dark header [class~="text-[#1d4231]"],
+html.dark header [class~="text-[#17462e]"],
+html.dark header [class~="text-[#207246]"] {
+  color: #d4d4d4;
 }
 
 html.dark [class~="text-[#912d1e]"],
@@ -182,15 +186,16 @@ html.dark [class~="text-[#9b3a1a]"] {
 
 html.dark [class~="text-[#8c5610]"],
 html.dark [class~="text-[#a86c18]"] {
-  color: #e9c27e;
+  color: #d4d4d4;
 }
 
 html.dark [class~="border-[#ded7cb]"],
 html.dark [class~="border-[#c0dcc9]"],
+html.dark [class~="border-[#c1decc]"],
 html.dark [class~="border-[#bde2cb]"],
 html.dark [class~="border-[#bde0ca]"],
 html.dark [class~="border-[#cbe8c6]"] {
-  border-color: #3b4c40;
+  border-color: #303030;
 }
 
 html.dark [class~="border-[#f0c0b8]"],
@@ -199,16 +204,57 @@ html.dark [class~="border-[#f2c3b8]"] {
 }
 
 html.dark [class~="border-[#f6d7ab]"] {
-  border-color: #5b4b2e;
+  border-color: #3b3528;
 }
 
 html.dark .leaflet-popup-content-wrapper,
 html.dark .leaflet-popup-tip {
-  background: #19241d !important;
-  color: #e5eee7 !important;
-  border-color: #3b4c40 !important;
+  background: #141414 !important;
+  color: #f0f0f0 !important;
+  border-color: #303030 !important;
 }
 
 html.dark .leaflet-container {
-  background: #222f26 !important;
+  background: #1b1b1b !important;
+}
+
+html.dark main [class~="bg-[#1d4231]"],
+html.dark main [class~="bg-[#207246]"],
+html.dark main [class~="bg-[#48995b]"],
+html.dark main [class~="bg-[#3d8e57]"],
+html.dark main [class~="bg-[#1e5d3a]"],
+html.dark main [class~="bg-[#132a1e]"],
+html.dark header [class~="bg-[#1d4231]"] {
+  background-color: #292929;
+}
+
+html.dark main [class~="text-[#1d4231]"]:hover,
+html.dark header [class~="text-[#1d4231]"]:hover {
+  color: #ffffff;
+}
+
+html.dark main [class~="hover:bg-[#153325]"]:hover,
+html.dark main [class~="hover:bg-[#d8eed3]"]:hover,
+html.dark header [class~="hover:bg-[#153325]"]:hover {
+  background-color: #383838;
+}
+
+html.dark main [class~="accent-[#1d4231]"] {
+  accent-color: #bdbdbd;
+}
+
+html.dark main [class~="focus:border-[#1d4231]"]:focus {
+  border-color: #a3a3a3;
+}
+
+html.dark main [class~="border-[#1d4231]"] {
+  border-color: #555555;
+}
+
+html.dark main [class~="border-[#1d4231]/30"] {
+  border-color: #555555;
+}
+
+html.dark main [class~="hover:border-[#1d4231]"]:hover {
+  border-color: #777777;
 }
